@@ -1,0 +1,4 @@
+execute if score @s timer matches ..0 if score @s mana matches 1.. if data entity @s {SelectedItem:{tag:{wand:"staff"}}} run function wand:wands/check/staff
+execute if score @s timer matches ..0 if score @s mana matches 1.. unless data entity @s {SelectedItem:{tag:{wand:"staff"}}} if data entity @s {Inventory:[{Slot:-106b,id:"minecraft:warped_fungus_on_a_stick",tag:{wand:"wand"}}]} run function wand:wands/check/wand
+execute if data entity @s {SelectedItem:{id:"minecraft:warped_fungus_on_a_stick",tag:{CustomModelData:8}}} if score @s max_mana matches ..40 run function wand:mana/mana_capacity_upgrade
+scoreboard players set @s click 0

@@ -1,0 +1,17 @@
+{
+    "criteria": {
+        "test": {
+            "trigger": "minecraft:consume_item",
+            "conditions": {
+                "item": {
+                    "item": "minecraft:potion",
+                    "nbt": "{Potion:mana}",
+                    "potion": "minecraft:empty"
+                }
+            }
+        }
+    },
+    "rewards": {
+        "function": "wand:mana/mana"
+    }
+}

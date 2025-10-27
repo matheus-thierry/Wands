@@ -1,0 +1,1 @@
+execute at @e[distance=1..7,type=!player,type=!axolotl,type=!arrow,type=!item,type=!item_frame,type=!armor_stand,type=!falling_block,type=!villager,type=!cow,type=!pig,type=!sheep,type=!wolf,type=!horse,type=!donkey,type=!llama,type=!parrot] run summon lightning_bolt ~ ~ ~

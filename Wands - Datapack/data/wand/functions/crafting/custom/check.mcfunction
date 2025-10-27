@@ -1,0 +1,2 @@
+execute at @e[type=item,nbt={Item:{tag:{Potion:"mana"}}},distance=..2.5] as @e[type=item,nbt={Item:{tag:{Potion:"mana"}}},distance=..2.5] if block ~ ~-0.3 ~ dispenser run function wand:crafting/custom/main
+execute at @s unless block ~ ~ ~ dispenser run function wand:crafting/custom/drop

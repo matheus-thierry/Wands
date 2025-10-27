@@ -1,0 +1,1 @@
+title @s actionbar ["Mana: ",{"score":{"name":"@s","objective":"mana"},"color":"blue"},{"text":"/","color":"dark_blue"},{"score":{"name":"@s","objective":"max_mana"},"color":"dark_blue"}]

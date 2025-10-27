@@ -1,0 +1,1 @@
+execute as @e[distance=0.5..10,type=!armor_stand,type=!arrow,type=!spectral_arrow,type=!item_frame,type=!item,type=!#impact_projectiles] run effect give @s glowing 5 0

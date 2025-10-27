@@ -1,0 +1,2 @@
+execute if data entity @s[scores={mana=5..}] {Inventory:[{Slot:-106b,tag:{type:mining}}]} run function wand:wands/wands/mining_wand
+execute if data entity @s[scores={mana=10..}] {Inventory:[{Slot:-106b,tag:{type:scouting}}]} run function wand:wands/wands/scouting_wand
